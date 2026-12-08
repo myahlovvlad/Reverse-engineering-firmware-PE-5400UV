@@ -1,0 +1,39 @@
+{
+  "state": "PC=0xB66A SP=0x2C cycles=353894400 instructions=236780274 exception=0 uart_overruns=0",
+  "key": {
+    "bit": 6,
+    "row": 3
+  },
+  "sequence": [
+    {
+      "frame": "mode_0_A.bin",
+      "mode": "A",
+      "xdata_3459": 1,
+      "preview": "mode_0_A.png"
+    },
+    {
+      "frame": "mode_1_C.bin",
+      "mode": "C",
+      "xdata_3459": 2,
+      "preview": "mode_1_C.png"
+    },
+    {
+      "frame": "mode_2_F.bin",
+      "mode": "F",
+      "xdata_3459": 3,
+      "preview": "mode_2_F.png"
+    },
+    {
+      "frame": "mode_3_T.bin",
+      "mode": "T",
+      "xdata_3459": 0,
+      "preview": "mode_3_T.png"
+    },
+    {
+      "frame": "mode_4_A.bin",
+      "mode": "A",
+      "xdata_3459": 1,
+      "preview": "mode_4_A.png"
+    }
+  ]
+}

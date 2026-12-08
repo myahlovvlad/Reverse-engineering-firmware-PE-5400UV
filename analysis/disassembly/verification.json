@@ -1,0 +1,9 @@
+{
+  "sha256": "90c38def685ccedc075e59ff1dfbe182e054623f4dd69d117baed6152ceef6c5",
+  "image_bytes": 65119,
+  "static_instructions": 17650,
+  "static_instruction_bytes": 32099,
+  "other_bytes": 33020,
+  "executed_instruction_starts": 7343,
+  "byte_identical_rebuild": true
+}

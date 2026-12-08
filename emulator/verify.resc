@@ -1,0 +1,2 @@
+include @emulator/pe5400.resc
+pe_verify

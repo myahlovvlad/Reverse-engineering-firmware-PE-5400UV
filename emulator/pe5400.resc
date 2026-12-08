@@ -1,0 +1,8 @@
+:name: PE-5400UV 3.17.0
+:description: Original APROM executed by the MCS-51 model.
+
+include @emulator/Pe5400Mcs51.cs
+mach create "pe5400uv"
+machine LoadPlatformDescription @emulator/pe5400.repl
+sysbus.mcs51 LoadImage @src_firmware/PRODUCT_UV_5400_RU.bin
+include @emulator/monitor.py

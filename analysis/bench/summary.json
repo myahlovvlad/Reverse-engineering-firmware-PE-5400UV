@@ -1,0 +1,95 @@
+{
+  "startup_home": {
+    "events": {
+      "A": 135,
+      "M": 328,
+      "H": 3
+    },
+    "adc": [
+      {
+        "command": "20",
+        "read": false,
+        "value": 1
+      },
+      {
+        "command": "10",
+        "read": false,
+        "value": 68
+      },
+      {
+        "command": "10",
+        "read": false,
+        "value": 44
+      }
+    ],
+    "steps": {
+      "filter": 306,
+      "secondary": 19,
+      "wavelength": 0
+    }
+  },
+  "adc": {
+    "events": {
+      "A": 57,
+      "M": 2,
+      "H": 1
+    },
+    "adc": [
+      {
+        "command": "38",
+        "read": true,
+        "value": 32123
+      }
+    ],
+    "steps": {
+      "filter": 0,
+      "secondary": 0,
+      "wavelength": 0
+    }
+  },
+  "wavelength": {
+    "events": {
+      "A": 1,
+      "M": 46,
+      "H": 1
+    },
+    "adc": [],
+    "steps": {
+      "filter": 0,
+      "secondary": 0,
+      "wavelength": 44
+    }
+  },
+  "wavelength_home": {
+    "events": {
+      "A": 45,
+      "M": 1150,
+      "H": 5
+    },
+    "adc": [
+      {
+        "command": "10",
+        "read": false,
+        "value": 4
+      }
+    ],
+    "steps": {
+      "filter": 634,
+      "secondary": 0,
+      "wavelength": 513
+    }
+  },
+  "filter": {
+    "events": {
+      "A": 1,
+      "M": 700,
+      "H": 3
+    },
+    "adc": [],
+    "steps": {
+      "filter": 698,
+      "secondary": 0,
+      "wavelength": 0
+    }
+  }
+}

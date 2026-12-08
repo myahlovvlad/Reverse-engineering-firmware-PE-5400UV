@@ -1,0 +1,5 @@
+:name: PE-5400UV W78E516DDG board probe
+
+include @emulator/pe5400.resc
+sysbus.mcs51 LoadImage @build/w78e516/pe5400_bsp.bin
+pe_verify_bsp

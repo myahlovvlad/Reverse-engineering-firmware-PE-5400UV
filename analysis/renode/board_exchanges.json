@@ -1,0 +1,89 @@
+{
+  "after": {
+    "adc_clock": 1, 
+    "adc_conversions": 5657, 
+    "adc_last_sample": 32123, 
+    "adc_setup": 60, 
+    "fault_mask": 0, 
+    "filter_position": -3839, 
+    "filter_steps": 4443, 
+    "profile": 3, 
+    "secondary_position": 7, 
+    "secondary_steps": 33, 
+    "wavelength_position": 5257, 
+    "wavelength_steps": 8449
+  }, 
+  "before": {
+    "adc_clock": 1, 
+    "adc_conversions": 5213, 
+    "adc_last_sample": 16000, 
+    "adc_setup": 60, 
+    "fault_mask": 0, 
+    "filter_position": -3141, 
+    "filter_steps": 3745, 
+    "profile": 3, 
+    "secondary_position": 7, 
+    "secondary_steps": 33, 
+    "wavelength_position": 5301, 
+    "wavelength_steps": 8405
+  }, 
+  "command_steps": {
+    "setfilter 2": 698, 
+    "swl 540": 44
+  }, 
+  "exchanges": [
+    {
+      "command": "connect", 
+      "tx": "connect\r\nok.\r\n>"
+    }, 
+    {
+      "command": "getwl", 
+      "tx": "getwl\r\n 546.0\r\n>"
+    }, 
+    {
+      "command": "ga", 
+      "tx": "ga\r\n8\r\n\r\n>"
+    }, 
+    {
+      "command": "ge", 
+      "tx": "ge\r\nBad Argument\r\n>"
+    }, 
+    {
+      "command": "ge 1", 
+      "tx": "ge 1\r\n16000\r\n\r\n>"
+    }, 
+    {
+      "command": "getdark", 
+      "tx": "getdark\r\n16000\r\n16000\r\n16000\r\n16000\r\n16000\r\n16000\r\n16000\r\n16000\r\n\r\n>"
+    }, 
+    {
+      "command": "ge 1", 
+      "tx": "ge 1\r\n32123\r\n\r\n>"
+    }, 
+    {
+      "command": "swl 540", 
+      "tx": "swl 540\r\n\r\n>"
+    }, 
+    {
+      "command": "getwl", 
+      "tx": "getwl\r\n 540.0\r\n>"
+    }, 
+    {
+      "command": "sa 3", 
+      "tx": "sa 3\r\n\r\n>"
+    }, 
+    {
+      "command": "ga", 
+      "tx": "ga\r\n3\r\n\r\n>"
+    }, 
+    {
+      "command": "setfilter 2", 
+      "tx": "setfilter 2\r\n\r\n>"
+    }, 
+    {
+      "command": "quit", 
+      "tx": "quit\r\n\r\n>"
+    }
+  ], 
+  "state": "PC=0xB66A SP=0x2E cycles=506880000 instructions=340594831 exception=0 uart_overruns=0"
+}

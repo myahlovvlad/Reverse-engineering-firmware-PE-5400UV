@@ -1,0 +1,2 @@
+// The address is for monitor diagnostics. MCS-51 CODE, IRAM and XDATA live in the core.
+mcs51: PE5400.Pe5400Mcs51 @ sysbus 0x10000
